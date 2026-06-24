@@ -74,4 +74,5 @@ ResolvAI_Deploy_HuggingFace.ipynb    # deploys the web app to Hugging Face
 
 Built by **Venkata Ramana** for the 5-Day AI Agents: Intensive Vibe Coding course by **Google & Kaggle**, using Google Gemini, the Agent Development Kit, and ChromaDB.
 
-![alt text](<Screenshot 2026-06-24 092747-1.jpg>)
+<img width="1622" height="982" alt="Screenshot 2026-06-24 092747" src="https://github.com/user-attachments/assets/e854fdb9-946c-4d59-9f85-6bc417e37cb5" />
+
