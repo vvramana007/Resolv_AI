@@ -62,9 +62,6 @@ A plain "bot that answers tickets" already exists. **ResolvAI does more:** it fi
 ```
 ResolvAI_Final_Submission.ipynb      # the complete project notebook (start here)
 ResolvAI_Deploy_HuggingFace.ipynb    # deploys the web app to Hugging Face
-resolvai_space/app.py                # the Gradio web app
-ResolvAI_Kaggle_Writeup.md           # project writeup
-ResolvAI_Video_Script.md             # 2-minute demo script
 ```
 
 ## Limitations & future work
