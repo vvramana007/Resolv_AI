@@ -51,7 +51,7 @@ A plain "bot that answers tickets" already exists. **ResolvAI does more:** it fi
 **Try it instantly:** open the [live demo](https://huggingface.co/spaces/vvramana/resolvai).
 
 **Run the full project:**
-1. Open `ResolvAI_Final_Submission.ipynb` in [Google Colab](https://colab.research.google.com).
+1. Open `Resolv_AI_Final.ipynb` in [Google Colab](https://colab.research.google.com).
 2. Get a free Gemini API key at [aistudio.google.com](https://aistudio.google.com/app/apikey) and a Kaggle API token.
 3. Run the notebook top to bottom — it loads the data, builds the vector memory, runs the multi-agent pipeline, discovers recurring problems, evaluates, and launches an in-notebook UI.
 
@@ -60,7 +60,7 @@ A plain "bot that answers tickets" already exists. **ResolvAI does more:** it fi
 ## Repo structure
 
 ```
-ResolvAI_Final_Submission.ipynb      # the complete project notebook (start here)
+Resolv_AI_Final.ipynb      # the complete project notebook (start here)
 ResolvAI_Deploy_HuggingFace.ipynb    # deploys the web app to Hugging Face
 ```
 
